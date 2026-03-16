@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry ❤️</title>
+
+<style>
+/* General body styling */
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial, sans-serif;
+  overflow:hidden;
+  background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ffd1dc,#ffe6f0);
+  background-size:400% 400%;
+  animation:bg 12s ease infinite;
+}
+
+/* Background animation */
+@keyframes bg{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* Card styling */
+.card{
+  background:white;
+  padding:35px;
+  border-radius:18px;
+  width:90%;           /* Responsive width */
+  max-width:400px;     /* Maximum width on larger screens */
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,0.25);
+  position:relative;
+  z-index:2;
+  box-sizing:border-box; /* Include padding in width */
+}
+
+/* Headings and paragraphs */
+h2{
+  color:#ff4b6e;
+  font-size:1.6em;
+  margin-bottom:20px;
+}
+
+p{
+  color:#444;
+  line-height:1.6;
+  font-size:1em;
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-50px;
+  font-size:20px;
+  animation:float 8s linear infinite;
+  opacity:0.7;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0) scale(1);
+    opacity:0.7;
+  }
+  100%{
+    transform:translateY(-110vh) scale(1.5);
+    opacity:0;
+  }
+}
+
+/* Mobile font adjustments */
+@media (max-width: 480px) {
+  h2 {
+    font-size:1.4em;
+  }
+  p {
+    font-size:0.95em;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>CHIKU I'm Really Sorry ❤️</h2>
+
+<p>
+CHIKU, I’m really sorry ❤️🥺<br><br>
+
+I’m truly sorry for my recent mistake. You mean more to me than words can ever explain. No one could ever replace you in my heart ❤️. You are everything to me 💖. I miss your smile and your presence more than I can say 😔💔.<br><br>
+
+Please forgive me and give us another chance to start again 🥺. I promise we can work through everything together 🤝❤️. I will stand by you in every situation, no matter what happens 💞. No matter what life brings, we will fix everything and make things right again 💫❤️.<br><br>
+
+❤️🥺
+</p>
+
+</div>
+
+<script>
+/* Create floating hearts continuously */
+function createHeart(){
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (Math.random()*20+15) + "px";
+  heart.style.animationDuration = (Math.random()*3+5) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 8000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
